@@ -2,7 +2,7 @@ class Moqtap < Formula
   desc "MoQT traffic inspection and recording"
   homepage "https://github.com/moqtap/cli"
   version "0.1.0"
-  license "MIT"
+  license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
